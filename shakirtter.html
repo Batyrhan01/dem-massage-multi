@@ -37,6 +37,9 @@ nav a:hover,nav a[aria-current]{color:#fff;border-color:var(--leaf)}
 .btn:hover{background:#1d7044}
 .btn:active{transform:scale(.98)}
 .btn.light{background:#fff;color:var(--deep)}
+.lang{display:flex;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:2px;font-size:13px;font-weight:600}
+.lang a,.lang span{padding:5px 11px;border-radius:999px;color:#d8e8dd;text-decoration:none}
+.lang span{background:#fff;color:var(--deep)}
 header .btn{padding:9px 18px;font-size:15px;background:#fff;color:var(--deep)}
 .hero{background:radial-gradient(120% 130% at 78% 30%,#1a6a41 0%,var(--deep) 62%);color:#fff;padding:56px 0 64px}
 .hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
@@ -125,6 +128,8 @@ footer a{color:#fff}
   .price{columns:1}
   header .wrap{gap:0 12px}
   header .btn{display:none}
+  .lang{margin-left:auto}
+  nav{order:3}
   nav{margin:0 -20px;padding:0 20px;width:calc(100% + 40px)}
   .brand{min-height:60px}
   html{scroll-padding-top:120px}
@@ -141,6 +146,7 @@ footer a{color:#fff}
 <header><div class="wrap">
   <a class="brand" href="./"><img src="img/logo.png" alt="" width="44" height="44">Дем массаж</a>
   <nav aria-label="Мәзір"><a href="./">Басты бет</a><a href="kurstar.html">Курстар</a><a href="ustaz.html">Ұстаз</a><a href="shakirtter.html" aria-current="page">Шәкірттер</a><a href="qyzmetter.html">Қызметтер</a><a href="bailanys.html">Байланыс</a></nav>
+  <div class="lang" role="group" aria-label="Тіл / Язык"><span aria-current="true">ҚАЗ</span><a href="ru/shakirtter.html" lang="ru">РУС</a></div>
   <a class="btn" href="https://wa.me/77713391133?text=%D0%A1%D3%99%D0%BB%D0%B5%D0%BC%D0%B5%D1%82%D1%81%D1%96%D0%B7%20%D0%B1%D0%B5!%20%D0%A1%D0%B0%D0%B9%D1%82%D1%82%D0%B0%D0%BD%20%D0%B6%D0%B0%D0%B7%D1%8B%D0%BF%20%D1%82%D2%B1%D1%80%D0%BC%D1%8B%D0%BD.%20%D0%9C%D0%B0%D1%81%D1%81%D0%B0%D0%B6%20%D0%BA%D1%83%D1%80%D1%81%D1%8B%20%D1%82%D1%83%D1%80%D0%B0%D0%BB%D1%8B%20%D0%B1%D1%96%D0%BB%D0%B3%D1%96%D0%BC%20%D0%BA%D0%B5%D0%BB%D0%B5%D0%B4%D1%96." target="_blank" rel="noopener">Жазылу</a>
 </div></header>
 <main>
